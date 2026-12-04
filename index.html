@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your Crew Does The Hard Work. We Make The Phone Ring. | Brand Collective Media Group</title>
-<meta name="description" content="2 shoot days, 30 days of marketing. One $1,499 package covers up to 2 removals filmed in full, expert interviews, customer testimonials, and $600 a month in ad spend. We take care of everything.">
+<meta name="description" content="2 shoot days, 30 days of marketing. One $2,099 all in package covers up to 2 removals filmed in full, expert interviews, customer testimonials, and $600 a month in ad spend included. We take care of everything.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap">
@@ -184,7 +184,7 @@ footer a:first-child{margin-left:0}
     <div class="hero-copy">
       <p>We follow your crew on real jobs, capturing every removal from the ground and the air with views that sell the labor behind the work. We educate your potential customers and guide you through the entire process. After the shoot, we design, create, and post for 30 days. The numbers will show, and the leads will come in. Let us do the work.</p>
       <a class="btn" href="#apply">Apply for a month of content</a>
-      <p class="soft">$1,499 all in. Covers up to 2 removals in full, interviews, customer testimonials, and $600/mo in ad spend in one package. We take care of everything. Metro Atlanta only.</p>
+      <p class="soft">$2,099 all in. Covers up to 2 removals in full, interviews, customer testimonials, and $600/mo in ad spend included in one price. We take care of everything. Metro Atlanta only.</p>
     </div>
   </div>
 </section>
@@ -277,14 +277,14 @@ footer a:first-child{margin-left:0}
 <section class="band" id="price"><div class="wrap money">
   <div>
     <h2>All in one package</h2>
-    <p class="price">$1,499</p>
-    <p>Covers your first month of shooting for up to 2 removals in full, expert interviews, customer testimonials, and $600 a month in ad spend. One package, and we take care of everything.</p>
+    <p class="price">$2,099</p>
+    <p>One price, all in. Covers your first month of shooting for up to 2 removals in full, expert interviews, customer testimonials, 30 days of marketing, and $600 a month in ad spend included. We take care of everything.</p>
     <dl class="terms">
       <div><dt>Up to 2 removals covered in full</dt><dd>2 shoot days included</dd></div>
-      <div><dt>Ad spend built into your package</dt><dd>$600/month included</dd></div>
-      <div><dt>To hold your start date</dt><dd>$499</dd></div>
-      <div><dt>Before ads launch on day 8</dt><dd>$1,000</dd></div>
-      <div><dt>To keep going after month one</dt><dd>$1,499 a month, pause anytime</dd></div>
+      <div><dt>Monthly ad spend included</dt><dd>$600/month built into the price</dd></div>
+      <div><dt>To hold your start date</dt><dd>$599</dd></div>
+      <div><dt>Before ads launch on day 8</dt><dd>$1,500</dd></div>
+      <div><dt>To keep going after month one</dt><dd>$2,099 a month, pause anytime</dd></div>
     </dl>
   </div>
   <div class="calc">
@@ -373,13 +373,13 @@ const CALENDAR = 'https://calendly.com/trarell-t';
 const $ = id => document.getElementById(id);
 const usd = n => '$' + n.toLocaleString('en-US');
 
-// Break even: $1,499 all in (includes $600/mo ad spend)
-const MONTH_COST = 1499;
+// Break even: $2,099 all in ($1,499 production/marketing + $600/mo ad spend included)
+const MONTH_COST = 2099;
 function calc(){
   const t = +$('ticket').value, n = Math.ceil(MONTH_COST / t);
   $('ticketVal').textContent = usd(t);
   $('jobs').textContent = n + (n === 1 ? ' removal' : ' removals');
-  $('jobsText').textContent = `${usd(n * t)} in work against ${usd(MONTH_COST)} all in, including $600 in ad spend.`;
+  $('jobsText').textContent = `${usd(n * t)} in work against ${usd(MONTH_COST)} all in, with $600 in ad spend included.`;
 }
 $('ticket').addEventListener('input', calc); calc();
 
