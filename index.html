@@ -184,7 +184,7 @@ footer a:first-child{margin-left:0}
     <div class="hero-copy">
       <p>We follow your crew on real jobs, capturing every removal from the ground and the air with views that sell the labor behind the work. We educate your potential customers and guide you through the entire process. After the shoot, we design, create, and post for 30 days. The numbers will show, and the leads will come in. Let us do the work.</p>
       <a class="btn" href="#apply">Apply for a month of content</a>
-      <p class="soft">$2,099 all in: up to 2 removals filmed in full, expert interviews, customer testimonials, and $600 a month in ad spend included. All for less than the cost of one removal, you have experts behind you bringing in more work and landing way more clients. Metro Atlanta only.</p>
+      <p class="soft">$2,099 all in: up to 2 removals filmed in full, expert interviews, customer testimonials, and $600 a month in ad spend included. All for less than the cost of one removal, you have experts behind you bringing in more work and landing way more clients.</p>
     </div>
   </div>
 </section>
@@ -318,9 +318,7 @@ footer a:first-child{margin-left:0}
     <form id="form" novalidate>
       <p class="count" id="count" aria-live="polite">Step 1 of 3</p>
       <div class="step">
-        <fieldset class="q"><legend>Do you work in metro Atlanta?</legend><div class="opts">
-          <label><input type="radio" name="atlanta" value="Yes"><span>Yes</span></label>
-          <label><input type="radio" name="atlanta" value="No"><span>No</span></label></div></fieldset>
+        <div class="q"><label class="lab" for="area">What city or area do you serve?</label><input class="text" id="area" name="area" placeholder="City and state"></div>
         <fieldset class="q"><legend>How many removals do you do a month?</legend><div class="opts">
           <label><input type="radio" name="removals" value="1 to 5"><span>1 to 5</span></label>
           <label><input type="radio" name="removals" value="6 to 15"><span>6 to 15</span></label>
@@ -397,6 +395,7 @@ function show(i, focus = true){
 $('back').addEventListener('click', () => show(at - 1));
 
 function problem(){
+  if (at === 0 && !form.elements.area.value.trim()) return [form.elements.area, 'Add the city or area you serve.'];
   const radios = [...new Set([...steps[at].querySelectorAll('[type=radio]')].map(r => r.name))];
   const missing = radios.find(n => !form.elements[n].value);
   if (missing) return [form.elements[missing][0], 'Pick an answer for each question.'];
@@ -434,8 +433,6 @@ form.addEventListener('submit', async e => {
   form.querySelectorAll('[aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
   const bad = problem();
   if (bad) { $('err').textContent = bad[1]; bad[0].setAttribute('aria-invalid', 'true'); bad[0].focus(); return; }
-  if (form.elements.atlanta.value === 'No')
-    return finish('Not in your area yet', "This work needs me on your job site, so it's metro Atlanta only for now. Thanks for checking.");
   if (at < steps.length - 1) return show(at + 1);
 
   const lead = Object.fromEntries(new FormData(form));
@@ -455,7 +452,7 @@ form.addEventListener('submit', async e => {
     countLead();
     return finish(`Got it, ${first}`, open() ? "I'll call you in the next few minutes from 404-931-4510." : "I'm off the clock right now. I'll call when I'm back, Monday to Saturday from 9am, or you can pick a time.", [['Pick a time instead', cal]]);
   }
-  const body = encodeURIComponent(`Tree removal content application\n${lead.name}, ${lead.business}\n${lead.phone}\n${lead.email}\nRemovals a month: ${lead.removals}\nCalls leads back: ${lead.speed}\nAverage removal: ${lead.average}\nWants: ${lead.goal} new customers a month\nOK to call and text: Yes${lead.ad ? '\nAd: ' + lead.ad : ''}`);
+  const body = encodeURIComponent(`Tree removal content application\n${lead.name}, ${lead.business}\nArea: ${lead.area}\n${lead.phone}\n${lead.email}\nRemovals a month: ${lead.removals}\nCalls leads back: ${lead.speed}\nAverage removal: ${lead.average}\nWants: ${lead.goal} new customers a month\nOK to call and text: Yes${lead.ad ? '\nAd: ' + lead.ad : ''}`);
   finish(`One more tap, ${first}`, "Your answers are ready to go. Send them to me by text or email and I'll call you.", [
     ['Text it to Trarell', `sms:${PHONE}?&body=${body}`, false, countLead],
     ['Email it instead', `mailto:${EMAIL}?subject=${encodeURIComponent('Tree content inquiry: ' + lead.business)}&body=${body}`, true, countLead],
