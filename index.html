@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tree Removal: Photos + Video + Leads, Done For You | Brand Collective Media Group</title>
+<meta name="description" content="2 shoot days, 30 days of marketing. One $1,499 package covers up to 2 removals filmed in full, expert interviews, customer testimonials, and $600 a month in ad spend. We take care of everything.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  color-scheme:dark;
+  --ink:#0a090c; --raised:#17151a; --line:#36323a; --field:#8b8491;
+  --paper:#f7f3ea; --soft:#bfb8ad; --gold:#e0a93b; --gold-up:#efbd58; --bad:#ffa28f;
+  --display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
+  --body:Inter,system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--paper);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0}
+ul,ol{list-style:none}
+fieldset{border:0;min-width:0}
+a{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold-up);outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2{font-family:var(--display);font-weight:800;text-transform:uppercase;text-wrap:balance}
+h1{font-size:clamp(46px,7.6vw,98px);line-height:.99}
+h2{font-size:clamp(38px,5vw,64px);line-height:.95}
+h3{font-size:19px;line-height:1.35;font-weight:700}
+.soft{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 26px;border:0;border-radius:4px;background:var(--gold);color:#181206;font:700 17px/1.2 var(--body);text-decoration:none;text-align:center;cursor:pointer}
+.btn:hover{background:var(--gold-up)}
+.btn:active{transform:translateY(1px)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.btn.quiet{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 1px var(--field)}
+.btn.quiet:hover{background:#26232a}
+
+.top{position:sticky;top:0;z-index:5;background:var(--ink);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.name{font:800 23px/1 var(--display);text-transform:uppercase;color:var(--paper);text-decoration:none;letter-spacing:.02em}
+.top nav{display:flex;align-items:center;gap:24px}
+.tel{color:var(--paper);font-weight:600;text-decoration:none;white-space:nowrap}
+.top .btn{min-height:44px;padding:8px 18px;font-size:15px}
+
+.hero{position:relative;overflow:hidden;background:#05060c;min-height:min(780px,calc(100svh - 69px));display:flex;align-items:center;padding:56px 0}
+.hero .wrap{position:relative}
+.sky{position:absolute;right:0;top:0;width:min(82%,1180px);height:100%;object-fit:cover;object-position:100% 100%;-webkit-mask-image:linear-gradient(90deg,transparent,#0005 28%,#000 54%);mask-image:linear-gradient(90deg,transparent,#0005 28%,#000 54%)}
+.hero h1{max-width:5.9em}
+.hero-copy{max-width:540px;margin-top:28px}
+.hero-copy p:first-child{font-size:21px;line-height:1.5}
+.hero-copy .btn{margin:26px 0 20px}
+.hero .soft{color:#ddd7cd}
+.storm{padding:88px 0}
+.lead{margin-top:16px;font-size:21px}
+.shots{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:36px}
+.shots img{grid-column:span 2;height:100%;aspect-ratio:1.5;object-fit:cover}
+.shots .big{grid-column:span 4;grid-row:span 2}
+.shots .half{grid-column:span 3}
+.credits{margin-top:16px;color:var(--soft);font-size:14px}
+figcaption{margin-top:12px;color:var(--soft);font-size:15px}
+
+.band{padding:88px 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:7fr 5fr;gap:72px;align-items:center}
+.path{margin-top:36px}
+.path li{padding:22px 0;border-top:1px solid var(--line)}
+.path p{color:var(--soft);max-width:58ch;margin-top:4px}
+
+.phone{width:min(340px,100%);margin-inline:auto;padding:26px 18px 30px;border:1px solid #57515c;border-radius:38px;background:#000}
+.clock{text-align:center;font:700 62px/1 var(--display);margin:18px 0 24px}
+.alert{background:#2a272e;border-radius:18px;padding:16px;font-size:15px;line-height:1.5}
+.alert b{display:block;font-size:16px}
+.alert dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin-top:10px}
+.alert dt{color:var(--soft)}
+.reply{margin-top:12px;background:#1b191e;border-radius:18px;padding:16px;font-size:15px;color:var(--soft)}
+.reply b{color:var(--paper);display:block}
+.phone-note{text-align:center;margin-top:14px;color:var(--soft);font-size:15px}
+
+.day{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.capture{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.capture figure{display:flex;flex-direction:column}
+.capture img{aspect-ratio:3/2;object-fit:cover;object-position:center 22%;border-radius:4px}
+.capture .tag{display:inline-block;margin-top:16px;font:700 13px/1.2 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.capture h3{margin-top:6px}
+.capture p{margin-top:6px;color:var(--soft);font-size:16px}
+.capture .credit{display:block;margin-top:8px;font-size:13px;color:var(--soft)}
+.day-sub{margin-top:56px;padding-top:48px;border-top:1px solid var(--line)}
+.get{margin-top:28px}
+.get li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line);align-items:center}
+.get b{font:800 40px/1 var(--display);color:var(--gold)}
+.get span span{display:block;color:var(--soft);font-size:16px}
+
+.credit{white-space:nowrap;opacity:.8}
+.straight p{margin-top:20px;font-size:19px}
+
+.money{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.price{font:800 clamp(92px,12vw,150px)/.9 var(--display);color:var(--gold);margin:22px 0 24px}
+.terms{margin-top:24px}
+.terms div{display:flex;justify-content:space-between;gap:24px;padding:13px 0;border-top:1px solid var(--line)}
+.terms dt{color:var(--soft)}
+.terms dd{font-weight:600;text-align:right}
+.calc{background:var(--raised);padding:32px;border-radius:6px}
+.calc label{display:flex;justify-content:space-between;gap:16px;margin-top:22px;font-weight:600}
+.calc input{width:100%;height:44px;accent-color:var(--gold);margin:4px 0 12px}
+.calc output{display:block}
+#jobs{font:800 46px/1 var(--display);text-transform:uppercase}
+.calc p{margin-top:10px;color:var(--soft);font-size:16px}
+
+.faq{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{padding:20px 40px 20px 0;font-weight:700;font-size:18px;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font:400 28px/1.3 var(--body);color:var(--gold)}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--soft);padding:0 40px 22px 0;max-width:64ch}
+
+.apply{background:var(--gold);color:#181206;padding:88px 0}
+.apply-row{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.apply-row>div:first-child p{margin-top:18px;font-size:19px;max-width:36ch}
+.apply-row>div:first-child a{color:inherit;font-weight:700}
+.card{background:var(--ink);color:var(--paper);padding:36px;border-radius:6px;min-height:430px}
+.count{color:var(--soft);font-size:15px;margin-bottom:18px}
+legend,.lab{display:block;padding:0;font-weight:700;margin-bottom:10px}
+.q+.q{margin-top:26px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.opts span{display:flex;align-items:center;min-height:48px;padding:10px 18px;border:1px solid var(--field);border-radius:4px;font-weight:500}
+.opts label:hover span{border-color:var(--paper)}
+.opts input:checked+span{background:var(--paper);border-color:var(--paper);color:var(--ink);font-weight:700}
+.opts input:focus-visible+span{outline:3px solid var(--gold-up);outline-offset:3px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.text{width:100%;min-height:50px;padding:10px 14px;background:var(--raised);border:1px solid var(--field);border-radius:4px;color:var(--paper);font:400 17px var(--body)}
+.text[aria-invalid=true]{border-color:var(--bad)}
+.agree{display:flex;gap:12px;margin-top:22px;font-size:15px;line-height:1.5;color:var(--soft);cursor:pointer}
+.agree input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--gold)}
+.err{color:var(--bad);min-height:26px;margin-top:16px;font-size:16px}
+.nav{display:flex;gap:12px;margin-top:8px}
+.nav .btn:last-child{flex:1}
+.done h3{font:800 44px/1 var(--display);text-transform:uppercase}
+.done p{margin:16px 0 24px}
+.done .btn{width:100%;margin-bottom:12px}
+
+footer{padding:36px 0 44px;color:var(--soft);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+footer a{color:var(--soft);margin-left:18px}
+footer a:first-child{margin-left:0}
+
+@media(max-width:860px){
+  .hero{display:block;min-height:0;padding:min(78vw,520px) 0 56px}
+  .sky{width:100%;height:min(88vw,580px);object-position:86% 100%;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+  .storm{padding:60px 0}
+  .shots{grid-template-columns:1fr 1fr;gap:8px}
+  .shots img{grid-column:auto}
+  .shots .big,.shots .half,.shots .last{grid-column:1/-1;grid-row:auto}
+  .split,.day,.capture,.money,.faq,.apply-row{grid-template-columns:minmax(0,1fr);gap:40px}
+  .hero-copy p:first-child{font-size:19px}
+  .hero-copy .btn{width:100%;margin:22px 0 16px}
+  .band,.apply{padding:60px 0}
+  .tel{display:none}
+  .card{padding:24px 20px}
+  .calc{padding:24px 20px}
+}
+@media(max-width:480px){.pair{grid-template-columns:1fr}.name{font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="name" href="#top">Brand Collective</a>
+  <nav aria-label="Contact"><a class="tel" href="tel:+14049314510">404-931-4510</a><a class="btn" href="#apply">Apply</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <img class="sky" src="funnel-assets/storm-hero.jpg" width="2100" height="1386" alt="Two large pines fallen across a house at night with lightning overhead" fetchpriority="high">
+  <div class="wrap">
+    <h1>Tree removal: photos&nbsp;+&nbsp;video +&nbsp;leads, done&nbsp;for&nbsp;you</h1>
+    <div class="hero-copy">
+      <p>2 shoot days. 30 days of marketing. We follow your guys around, capture footage, interview the experts, and educate customers on why you are the next call for inspections or removal before disaster strikes.</p>
+      <a class="btn" href="#apply">Apply for a month of content</a>
+      <p class="soft">$1,499 all in. Covers up to 2 removals in full, interviews, customer testimonials, and $600/mo in ad spend in one package. We take care of everything. Metro Atlanta only.</p>
+    </div>
+  </div>
+</section>
+
+<section class="storm"><div class="wrap">
+  <h2>The storm hits. Your crew goes to work.</h2>
+  <p class="lead">Most homeowners call after this. Your ads reach them before.</p>
+  <div class="shots">
+    <img class="big" src="funnel-assets/pine-on-house.jpg" width="1500" height="997" loading="lazy" alt="A large pine tree fallen across the roof of a brick house">
+    <img src="funnel-assets/tree-through-house.jpg" width="1200" height="798" loading="lazy" alt="A huge uprooted tree that has crushed the side of a house">
+    <img src="funnel-assets/drone-dead-trees-homes.jpg" width="1920" height="1273" loading="lazy" alt="Aerial view of dead and dying brown trees standing among houses in a wooded neighborhood">
+    <img class="half" src="funnel-assets/arborist-cutting.jpg" width="1500" height="1000" loading="lazy" alt="An arborist in a climbing harness cutting a tall tree trunk with a chainsaw as wood chips fly">
+    <img class="half" src="funnel-assets/chainsaw-log.jpg" width="1200" height="800" loading="lazy" alt="A worker in a hard hat cutting through a fallen trunk with a chainsaw">
+    <img src="funnel-assets/chainsaw-limb.jpg" width="1200" height="800" loading="lazy" alt="A worker in a face shield and chaps sawing a large limb">
+    <img src="funnel-assets/clearing-roof.jpg" width="1200" height="946" loading="lazy" alt="Two men cutting a fallen tree off a crushed roof">
+    <img class="last" src="funnel-assets/wood-chipper.jpg" width="1200" height="797" loading="lazy" alt="A worker feeding branches into a yellow wood chipper">
+  </div>
+  <p class="credits">Stock photos, not our client jobs. The top image combines two of them. Photos: FEMA, NOAA, USDA Forest Service, BLM, U.S. Navy, U.S. Air Force, Pexels photographers Pok Rie, Vitalii Ovchar, Henk Schuurmans, and Mjrmtg on Wikimedia Commons. No endorsement implied.</p>
+</div></section>
+
+<section class="band"><div class="wrap split">
+  <div>
+    <h2>2 shoot days to your next call</h2>
+    <ol class="path">
+      <li><h3>We follow your crew</h3><p>Across two real shoot days we follow your guys around, fly drone shots of dying trees and removals, and interview your experts on camera explaining what a dead tree looks like.</p></li>
+      <li><h3>We educate homeowners</h3><p>Four ads go to homeowners near you, showing the warning signs and why your company is the next call for inspections or removal before disaster strikes.</p></li>
+      <li><h3>Your phone gets the request</h3><p>The homeowner gets an instant text from your business. You call back while they're still thinking about that tree.</p></li>
+    </ol>
+  </div>
+  <div>
+    <div class="phone" role="img" aria-label="Example phone screen showing a new tree health check request from a homeowner in Decatur">
+      <div class="clock">10:42</div>
+      <div class="alert"><b>New tree check request</b>
+        <dl><dt>Tree</dt><dd>Big oak, leaning at the house</dd><dt>Area</dt><dd>Decatur</dd><dt>When</dt><dd>This week</dd></dl></div>
+      <div class="reply"><b>Text sent to homeowner</b>Thanks for reaching out. We got your request and we'll call you in a few minutes.</div>
+    </div>
+    <p class="phone-note">Example of a lead alert</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>2 shoot days. 30 days of marketing.</h2>
+  <p class="lead soft">We follow your guys around, capture footage, interview the experts, and educate customers on why you are the next call for inspections or removal before disaster strikes.</p>
+  <div class="capture">
+    <figure>
+      <img src="funnel-assets/drone-dying-tree.jpg" width="1500" height="999" loading="lazy" alt="Top down drone photo of bare dead and dying trees standing inside a green tree canopy">
+      <span class="tag">Drone shot 01</span>
+      <h3>The dying tree from above</h3>
+      <p>Aerial view of dead and dying canopies standing out from healthy green trees so homeowners spot the risk right away.</p>
+      <span class="credit">Stock example: Pok Rie / Pexels</span>
+    </figure>
+    <figure>
+      <img src="funnel-assets/drone-cutting-tree.jpg" width="1500" height="844" loading="lazy" alt="Drone shot looking down at heavy equipment cutting and clearing felled trees in a wooded lot">
+      <span class="tag">Drone shot 02</span>
+      <h3>The tree being cut down</h3>
+      <p>Drone coverage of the takedown and clearing in action, showing your crew, rigging, and equipment at full scale.</p>
+      <span class="credit">Stock example: Vitalii Ovchar / Pexels</span>
+    </figure>
+    <figure>
+      <img src="funnel-assets/ceo-tree-health-interview.jpg" width="1280" height="720" loading="lazy" alt="A tree company CEO wearing a clip on microphone being filmed on a cinema camera rig beside a decaying tree trunk as he explains tree health in front of a home">
+      <span class="tag">CEO interview</span>
+      <h3>Educating homeowners on tree health</h3>
+      <p>We film you or your lead tree expert on our cinema rig right beside a dying tree, educating homeowners on what to look for before disaster strikes.</p>
+      <span class="credit">Concept visual: replaced with your real shoot</span>
+    </figure>
+  </div>
+  <div class="day day-sub">
+    <figure><img src="funnel-assets/crew-removing-tree.jpg" width="1500" height="997" loading="lazy" alt="A crew using a lift to take an uprooted tree off a house"><figcaption>The kind of job we want to film with you. <span class="credit">Photo: FEMA</span></figcaption></figure>
+    <div>
+      <h2>What you get in one package</h2>
+      <ul class="get">
+        <li><b>2</b><span>Removals covered in full<span>2 shoot days following your crew with cinema cameras and drone</span></span></li>
+        <li><b>4</b><span>Ads + $600 ad spend included<span>Edited, captioned, and run on Facebook and Instagram for you</span></span></li>
+        <li><b>2</b><span>Interviews + testimonials<span>Your experts explaining dead trees plus real customer testimonials</span></span></li>
+        <li><b>1</b><span>Full marketing engine<span>Lead page, instant follow up texts, photos, and 30 days managed</span></span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap split">
+  <figure><img src="funnel-assets/drone-timber-removal.jpg" width="1920" height="1080" loading="lazy" alt="Top down drone view of an active tree cutting and log removal operation with cables and heavy equipment"><figcaption>Drone perspective of active tree clearing and rigging. <span class="credit">Photo: Bureau of Land Management</span></figcaption></figure>
+  <div class="straight">
+    <h2>New to tree removal. Not new to cameras.</h2>
+    <p>I'm Trarell Torrence. I've been shooting since 2000, for more than 100 brands. Removal companies are my new focus, so I won't show you made up results. Every week you'll see your own: requests, inspections and jobs booked.</p>
+    <p><a href="https://brandcollective.media/portfolio">See my other work</a></p>
+  </div>
+</div></section>
+
+<section class="band" id="price"><div class="wrap money">
+  <div>
+    <h2>All in one package</h2>
+    <p class="price">$1,499</p>
+    <p>Covers your first month of shooting for up to 2 removals in full, expert interviews, customer testimonials, and $600 a month in ad spend. One package, and we take care of everything.</p>
+    <dl class="terms">
+      <div><dt>Up to 2 removals covered in full</dt><dd>2 shoot days included</dd></div>
+      <div><dt>Ad spend built into your package</dt><dd>$600/month included</dd></div>
+      <div><dt>To hold your start date</dt><dd>$499</dd></div>
+      <div><dt>Before ads launch on day 8</dt><dd>$1,000</dd></div>
+      <div><dt>To keep going after month one</dt><dd>$1,499 a month, pause anytime</dd></div>
+    </dl>
+  </div>
+  <div class="calc">
+    <h3>How many jobs would cover it?</h3>
+    <label for="ticket"><span>Your average removal</span><span id="ticketVal">$3,000</span></label>
+    <input id="ticket" type="range" min="800" max="7000" step="100" value="3000">
+    <output for="ticket"><span id="jobs">1 removal</span></output>
+    <p id="jobsText"></p>
+    <p>This is math on your price before crew costs. It isn't a promise of jobs.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap faq">
+  <h2>Before you apply</h2>
+  <div>
+    <details open><summary>Do you guarantee jobs?</summary><p>No. Closing the job depends on your price and how fast you answer. I guarantee my part: if I miss the 30 day delivery for reasons on my side, I refund my production and management fee. The $600 ad spend paid out to Meta cannot be refunded once spent. The clock pauses if we're waiting on you for access, shoot days or payment.</p></details>
+    <details><summary>What if the ads don't bring inspections?</summary><p>If you answer leads on time and have no inspections held after two weeks of live ads, I replace the weakest ads once at no extra fee.</p></details>
+    <details><summary>Will filming slow my crew down?</summary><p>We follow your guys around the job without getting in the way. Your crew chief's safety call always beats our shot list. We cover up to 2 removals in full across 2 shoot days, with safe drone airspace and about 15 minutes with your experts and customers on camera.</p></details>
+    <details><summary>Who owns the videos and photos?</summary><p>You do. We handle the entire ad setup, $600 monthly ad spend, and management for you, and all finished photos and videos are yours once the month is paid in full.</p></details>
+    <details><summary>What do I have to do?</summary><p>Answer your leads fast. I set up the alerts and the texts, but you or someone on your team makes the call.</p></details>
+  </div>
+</div></section>
+
+<section class="apply" id="apply"><div class="wrap apply-row">
+  <div>
+    <h2>See if it fits your company</h2>
+    <p>Five quick questions, then your contact info. I call you myself.</p>
+    <p>Rather talk now? <a href="tel:+14049314510">Call 404-931-4510</a></p>
+  </div>
+  <div class="card">
+    <form id="form" novalidate>
+      <p class="count" id="count" aria-live="polite">Step 1 of 3</p>
+      <div class="step">
+        <fieldset class="q"><legend>Do you work in metro Atlanta?</legend><div class="opts">
+          <label><input type="radio" name="atlanta" value="Yes"><span>Yes</span></label>
+          <label><input type="radio" name="atlanta" value="No"><span>No</span></label></div></fieldset>
+        <fieldset class="q"><legend>How many removals do you do a month?</legend><div class="opts">
+          <label><input type="radio" name="removals" value="1 to 5"><span>1 to 5</span></label>
+          <label><input type="radio" name="removals" value="6 to 15"><span>6 to 15</span></label>
+          <label><input type="radio" name="removals" value="More than 15"><span>More than 15</span></label></div></fieldset>
+      </div>
+      <div class="step" hidden>
+        <fieldset class="q"><legend>How fast can you call a new lead?</legend><div class="opts">
+          <label><input type="radio" name="speed" value="Minutes"><span>Within minutes</span></label>
+          <label><input type="radio" name="speed" value="Hours"><span>Within hours</span></label>
+          <label><input type="radio" name="speed" value="Next day"><span>Next day</span></label></div></fieldset>
+        <fieldset class="q"><legend>What's your average removal?</legend><div class="opts">
+          <label><input type="radio" name="average" value="Under $1,500"><span>Under $1,500</span></label>
+          <label><input type="radio" name="average" value="$1,500 to $3,000"><span>$1,500 to $3,000</span></label>
+          <label><input type="radio" name="average" value="Over $3,000"><span>Over $3,000</span></label></div></fieldset>
+        <fieldset class="q"><legend>How many new customers do you want a month?</legend><div class="opts">
+          <label><input type="radio" name="goal" value="3 to 5"><span>3 to 5</span></label>
+          <label><input type="radio" name="goal" value="6 to 10"><span>6 to 10</span></label>
+          <label><input type="radio" name="goal" value="More than 10"><span>More than 10</span></label></div></fieldset>
+      </div>
+      <div class="step" hidden>
+        <div class="pair">
+          <div><label class="lab" for="name">Your name</label><input class="text" id="name" name="name" autocomplete="name"></div>
+          <div><label class="lab" for="business">Company name</label><input class="text" id="business" name="business" autocomplete="organization"></div>
+          <div><label class="lab" for="phone">Mobile phone</label><input class="text" id="phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div><label class="lab" for="email">Email</label><input class="text" id="email" name="email" type="email" autocomplete="email"></div>
+        </div>
+        <label class="agree"><input type="checkbox" name="consent" value="Yes"><span>Brand Collective Media Group may call and text me about this request. Message and data rates may apply. Reply STOP to end. Consent isn't required to buy.</span></label>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+      <div class="nav"><button class="btn quiet" type="button" id="back" hidden>Back</button><button class="btn" type="submit" id="next">Continue</button></div>
+    </form>
+    <div class="done" id="done" tabindex="-1" hidden></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Brand Collective Media Group, Atlanta</span>
+  <span><a href="https://brandcollective.media/portfolio">Portfolio</a><a href="https://brandcollective.media/privacy">Privacy</a><a href="https://brandcollective.media/terms">Terms</a></span>
+</div></footer>
+
+<script>
+// SETTINGS. Paste your form service address (Formspree, Zapier, CRM webhook) between the quotes.
+// While it is empty, applicants finish by texting or emailing you their answers.
+const FORM_ENDPOINT = '';
+const PHONE = '+14049314510';
+const EMAIL = 'trarell.t@gmail.com';
+const CALENDAR = 'https://calendly.com/trarell-t';
+
+const $ = id => document.getElementById(id);
+const usd = n => '$' + n.toLocaleString('en-US');
+
+// Break even: $1,499 all in (includes $600/mo ad spend)
+const MONTH_COST = 1499;
+function calc(){
+  const t = +$('ticket').value, n = Math.ceil(MONTH_COST / t);
+  $('ticketVal').textContent = usd(t);
+  $('jobs').textContent = n + (n === 1 ? ' removal' : ' removals');
+  $('jobsText').textContent = `${usd(n * t)} in work against ${usd(MONTH_COST)} all in, including $600 in ad spend.`;
+}
+$('ticket').addEventListener('input', calc); calc();
+
+const form = $('form'), steps = [...form.querySelectorAll('.step')];
+let at = 0;
+function show(i, focus = true){
+  at = i;
+  steps.forEach((s, n) => s.hidden = n !== i);
+  $('count').textContent = `Step ${i + 1} of ${steps.length}`;
+  $('back').hidden = i === 0;
+  $('next').textContent = i === steps.length - 1 ? 'Send my application' : 'Continue';
+  $('err').textContent = '';
+  if (focus) steps[i].querySelector('input').focus({preventScroll:true});
+}
+$('back').addEventListener('click', () => show(at - 1));
+
+function problem(){
+  const radios = [...new Set([...steps[at].querySelectorAll('[type=radio]')].map(r => r.name))];
+  const missing = radios.find(n => !form.elements[n].value);
+  if (missing) return [form.elements[missing][0], 'Pick an answer for each question.'];
+  if (at < steps.length - 1) return null;
+  const f = form.elements;
+  for (const [id, msg] of [['name','Add your name.'],['business','Add your company name.']])
+    if (!f[id].value.trim()) return [f[id], msg];
+  if (!/^1?\d{10}$/.test(f.phone.value.replace(/\D/g, ''))) return [f.phone, 'Add a 10 digit phone number.'];
+  if (!/^\S+@\S+\.\S+$/.test(f.email.value.trim())) return [f.email, 'Check your email address.'];
+  if (!f.consent.checked) return [f.consent, 'Check the box so I can call you about this.'];
+}
+
+function finish(title, text, links = []){
+  const box = $('done'); box.replaceChildren();
+  const h = document.createElement('h3'), p = document.createElement('p');
+  h.textContent = title; p.textContent = text; box.append(h, p);
+  links.forEach(([label, href, quiet, onClick]) => {
+    const a = document.createElement('a');
+    a.className = 'btn' + (quiet ? ' quiet' : ''); a.href = href; a.textContent = label;
+    if (onClick) a.addEventListener('click', onClick, {once:true});
+    box.append(a);
+  });
+  form.hidden = true; box.hidden = false; box.focus({preventScroll:true});
+  $('apply').scrollIntoView();
+}
+function open(){ // Mon-Sat, 9 to 6 Atlanta time
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {timeZone:'America/New_York', weekday:'short', hour:'numeric', hourCycle:'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return p.weekday !== 'Sun' && +p.hour >= 9 && +p.hour < 18;
+}
+let counted = false;
+const countLead = () => { if (!counted && window.fbq) { counted = true; fbq('track', 'Lead'); } };
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  form.querySelectorAll('[aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  const bad = problem();
+  if (bad) { $('err').textContent = bad[1]; bad[0].setAttribute('aria-invalid', 'true'); bad[0].focus(); return; }
+  if (form.elements.atlanta.value === 'No')
+    return finish('Not in your area yet', "This work needs me on your job site, so it's metro Atlanta only for now. Thanks for checking.");
+  if (at < steps.length - 1) return show(at + 1);
+
+  const lead = Object.fromEntries(new FormData(form));
+  lead.ad = new URLSearchParams(location.search).get('utm_content') || '';
+  const first = lead.name.trim().split(/\s+/)[0];
+  const cal = `${CALENDAR}?name=${encodeURIComponent(lead.name)}&email=${encodeURIComponent(lead.email)}`;
+  let sent = false;
+  if (FORM_ENDPOINT) {
+    $('next').disabled = true; $('next').textContent = 'Sending';
+    try {
+      const r = await fetch(FORM_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json', Accept:'application/json'}, body:JSON.stringify(lead)});
+      sent = r.ok;
+    } catch {}
+    $('next').disabled = false;
+  }
+  if (sent) {
+    countLead();
+    return finish(`Got it, ${first}`, open() ? "I'll call you in the next few minutes from 404-931-4510." : "I'm off the clock right now. I'll call when I'm back, Monday to Saturday from 9am, or you can pick a time.", [['Pick a time instead', cal]]);
+  }
+  const body = encodeURIComponent(`Tree removal content application\n${lead.name}, ${lead.business}\n${lead.phone}\n${lead.email}\nRemovals a month: ${lead.removals}\nCalls leads back: ${lead.speed}\nAverage removal: ${lead.average}\nWants: ${lead.goal} new customers a month\nOK to call and text: Yes${lead.ad ? '\nAd: ' + lead.ad : ''}`);
+  finish(`One more tap, ${first}`, "Your answers are ready to go. Send them to me by text or email and I'll call you.", [
+    ['Text it to Trarell', `sms:${PHONE}?&body=${body}`, false, countLead],
+    ['Email it instead', `mailto:${EMAIL}?subject=${encodeURIComponent('Tree content inquiry: ' + lead.business)}&body=${body}`, true, countLead],
+    ['Pick a time to talk', cal, true]
+  ]);
+});
+</script>
+</body>
+</html>
